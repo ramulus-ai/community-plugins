@@ -1,0 +1,12 @@
+{
+  "smallest-changes": {
+    "summary": "Echo a bounded review note.",
+    "attribution": "Ramulus contributors",
+    "license": "Apache-2.0"
+  },
+  "change-note": {
+    "summary": "A small multi-file example with a local helper.",
+    "attribution": "Ramulus contributors",
+    "license": "Apache-2.0"
+  }
+}
