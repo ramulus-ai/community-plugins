@@ -1,0 +1,5 @@
+registry-build/
+installed/
+tmp/
+build.json
+install.json
