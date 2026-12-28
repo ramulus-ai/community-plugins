@@ -3,3 +3,8 @@ installed/
 tmp/
 build.json
 install.json
+online-build/
+online-installed/
+online-cache/
+online-build.log
+online-install.log
