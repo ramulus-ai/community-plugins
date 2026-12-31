@@ -8,5 +8,10 @@
     "summary": "A small multi-file example with a local helper module.",
     "attribution": "Ramulus contributors",
     "license": "Apache-2.0"
+  },
+  "unique-lines": {
+    "summary": "Trim a pasted list and remove blank or repeated lines, keeping the first occurrence and matching case exactly.",
+    "attribution": "Ramulus contributors",
+    "license": "Apache-2.0"
   }
 }
